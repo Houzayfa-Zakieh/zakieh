@@ -1,0 +1,65 @@
+{
+  "name": "zakieh",
+  "version": "0.1.0",
+  "description": "Scaffold a Next.js or React project with the folder architecture you choose (TBA, FBA or Hybrid).",
+  "keywords": [
+    "scaffold",
+    "cli",
+    "nextjs",
+    "react",
+    "vite",
+    "architecture",
+    "feature-based",
+    "create-app"
+  ],
+  "author": "Houzayfa Zakieh (حذيفة زكيه) <https://zakieh.dev>",
+  "homepage": "https://zakieh.dev",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "zakieh": "dist/bin.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "commander": "^15.1.0",
+    "execa": "^10.2.1",
+    "jsonc-parser": "^3.3.1",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Houzayfa-Zakieh/zakieh.git",
+    "directory": "packages/zakieh"
+  },
+  "bugs": {
+    "url": "https://github.com/Houzayfa-Zakieh/zakieh/issues"
+  }
+}

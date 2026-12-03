@@ -1,0 +1,39 @@
+{
+  "name": "create-zakieh",
+  "version": "0.1.0",
+  "description": "Run `npm create zakieh@latest` to scaffold a Next.js or React project with the folder architecture you choose.",
+  "keywords": [
+    "create",
+    "scaffold",
+    "cli",
+    "nextjs",
+    "react",
+    "zakieh"
+  ],
+  "author": "Houzayfa Zakieh (حذيفة زكيه) <https://zakieh.dev>",
+  "homepage": "https://zakieh.dev",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "create-zakieh": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "zakieh": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Houzayfa-Zakieh/zakieh.git",
+    "directory": "packages/create-zakieh"
+  },
+  "bugs": {
+    "url": "https://github.com/Houzayfa-Zakieh/zakieh/issues"
+  }
+}

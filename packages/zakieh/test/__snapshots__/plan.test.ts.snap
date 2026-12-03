@@ -1,0 +1,1981 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`project plan snapshots (framework x architecture x language) > next / fba / js 1`] = `
+"=== src/app/about-us/page.js
+import { AboutUsPage } from '@/features/about-us'
+
+export default function Page() {
+  return <AboutUsPage />
+}
+
+=== src/app/dashboard/layout.js
+export default function DashboardLayout({ children }) {
+  return <section>{children}</section>
+}
+
+=== src/app/dashboard/page.js
+import { DashboardPage } from '@/features/dashboard'
+
+export default function Page() {
+  return <DashboardPage />
+}
+
+=== src/app/orders/[id]/page.js
+import { Suspense } from 'react'
+import { OrdersPage } from '@/features/orders'
+
+async function Content({ params }) {
+  const { id } = await params
+
+  return <OrdersPage id={id} />
+}
+
+export default function Page({ params }) {
+  return (
+    <Suspense fallback={null}>
+      <Content params={params} />
+    </Suspense>
+  )
+}
+
+=== src/app/orders/layout.js
+export default function OrdersLayout({ children }) {
+  return <section>{children}</section>
+}
+
+=== src/app/page.js
+import { HomePage } from '@/features/home'
+
+export default function Page() {
+  return <HomePage />
+}
+
+=== src/app/products/[id]/page.js
+import { Suspense } from 'react'
+import { ProductsPage } from '@/features/products'
+
+async function Content({ params }) {
+  const { id } = await params
+
+  return <ProductsPage id={id} />
+}
+
+export default function Page({ params }) {
+  return (
+    <Suspense fallback={null}>
+      <Content params={params} />
+    </Suspense>
+  )
+}
+
+=== src/features/about-us/AboutUsPage.js
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/features/about-us/AboutUsPage.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.js
+export { AboutUsPage } from './AboutUsPage'
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/dashboard/components/.gitkeep
+
+=== src/features/dashboard/DashboardPage.js
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/features/dashboard/DashboardPage.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.js
+export { DashboardPage } from './DashboardPage'
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/HomePage.js
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/features/home/HomePage.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.js
+export { HomePage } from './HomePage'
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/orders/components/.gitkeep
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.js
+export { OrdersPage } from './OrdersPage'
+
+=== src/features/orders/OrdersPage.js
+export function OrdersPage({ id }) {
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/orders/OrdersPage.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.js
+export { ProductsPage } from './ProductsPage'
+
+=== src/features/products/ProductsPage.js
+export function ProductsPage({ id }) {
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/products/ProductsPage.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/products/services/.gitkeep
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > next / fba / ts 1`] = `
+"=== src/app/about-us/page.tsx
+import { AboutUsPage } from '@/features/about-us'
+
+export default function Page() {
+  return <AboutUsPage />
+}
+
+=== src/app/dashboard/layout.tsx
+export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+  return <section>{children}</section>
+}
+
+=== src/app/dashboard/page.tsx
+import { DashboardPage } from '@/features/dashboard'
+
+export default function Page() {
+  return <DashboardPage />
+}
+
+=== src/app/orders/[id]/page.tsx
+import { Suspense } from 'react'
+import { OrdersPage } from '@/features/orders'
+
+async function Content({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+
+  return <OrdersPage id={id} />
+}
+
+export default function Page({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <Suspense fallback={null}>
+      <Content params={params} />
+    </Suspense>
+  )
+}
+
+=== src/app/orders/layout.tsx
+export default function OrdersLayout({ children }: { children: React.ReactNode }) {
+  return <section>{children}</section>
+}
+
+=== src/app/page.tsx
+import { HomePage } from '@/features/home'
+
+export default function Page() {
+  return <HomePage />
+}
+
+=== src/app/products/[id]/page.tsx
+import { Suspense } from 'react'
+import { ProductsPage } from '@/features/products'
+
+async function Content({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+
+  return <ProductsPage id={id} />
+}
+
+export default function Page({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <Suspense fallback={null}>
+      <Content params={params} />
+    </Suspense>
+  )
+}
+
+=== src/features/about-us/AboutUsPage.tsx
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/features/about-us/AboutUsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.ts
+export { AboutUsPage } from './AboutUsPage'
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/about-us/types/.gitkeep
+
+=== src/features/dashboard/components/.gitkeep
+
+=== src/features/dashboard/DashboardPage.tsx
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/features/dashboard/DashboardPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.ts
+export { DashboardPage } from './DashboardPage'
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/dashboard/types/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/HomePage.tsx
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/features/home/HomePage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.ts
+export { HomePage } from './HomePage'
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/home/types/.gitkeep
+
+=== src/features/orders/components/.gitkeep
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.ts
+export { OrdersPage } from './OrdersPage'
+
+=== src/features/orders/OrdersPage.tsx
+export function OrdersPage({ id }: { id: string }) {
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/orders/OrdersPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/orders/types/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.ts
+export { ProductsPage } from './ProductsPage'
+
+=== src/features/products/ProductsPage.tsx
+export function ProductsPage({ id }: { id: string }) {
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/products/ProductsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/products/services/.gitkeep
+
+=== src/features/products/types/.gitkeep
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > next / hybrid / js 1`] = `
+"=== src/app/about-us/page.js
+export default function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/app/about-us/page.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/dashboard/layout.js
+export default function DashboardLayout({ children }) {
+  return <section>{children}</section>
+}
+
+=== src/app/dashboard/page.js
+export default function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/app/dashboard/page.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/orders/[id]/page.js
+import { Suspense } from 'react'
+
+async function OrdersContent({ params }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/orders/[id]/page.js to change this page.</p>
+    </main>
+  )
+}
+
+export default function OrdersPage({ params }) {
+  return (
+    <Suspense fallback={null}>
+      <OrdersContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/app/orders/layout.js
+export default function OrdersLayout({ children }) {
+  return <section>{children}</section>
+}
+
+=== src/app/page.js
+export default function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/app/page.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/products/[id]/page.js
+import { Suspense } from 'react'
+
+async function ProductsContent({ params }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/products/[id]/page.js to change this page.</p>
+    </main>
+  )
+}
+
+export default function ProductsPage({ params }) {
+  return (
+    <Suspense fallback={null}>
+      <ProductsContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.js
+export {}
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/dashboard/components/.gitkeep
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.js
+export {}
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.js
+export {}
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/orders/components/.gitkeep
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.js
+export {}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.js
+export {}
+
+=== src/features/products/services/.gitkeep
+
+=== src/shared/components/common/.gitkeep
+
+=== src/shared/components/layout/.gitkeep
+
+=== src/shared/components/ui/.gitkeep
+
+=== src/shared/constants/.gitkeep
+
+=== src/shared/hooks/.gitkeep
+
+=== src/shared/lib/.gitkeep
+
+=== src/shared/utils/.gitkeep
+
+=== src/store/.gitkeep
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > next / hybrid / ts 1`] = `
+"=== src/app/about-us/page.tsx
+export default function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/app/about-us/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/dashboard/layout.tsx
+export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+  return <section>{children}</section>
+}
+
+=== src/app/dashboard/page.tsx
+export default function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/app/dashboard/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/orders/[id]/page.tsx
+import { Suspense } from 'react'
+
+async function OrdersContent({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/orders/[id]/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+export default function OrdersPage({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <Suspense fallback={null}>
+      <OrdersContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/app/orders/layout.tsx
+export default function OrdersLayout({ children }: { children: React.ReactNode }) {
+  return <section>{children}</section>
+}
+
+=== src/app/page.tsx
+export default function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/app/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/products/[id]/page.tsx
+import { Suspense } from 'react'
+
+async function ProductsContent({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/products/[id]/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+export default function ProductsPage({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <Suspense fallback={null}>
+      <ProductsContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.ts
+export {}
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/about-us/types/.gitkeep
+
+=== src/features/dashboard/components/.gitkeep
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.ts
+export {}
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/dashboard/types/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.ts
+export {}
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/home/types/.gitkeep
+
+=== src/features/orders/components/.gitkeep
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.ts
+export {}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/orders/types/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.ts
+export {}
+
+=== src/features/products/services/.gitkeep
+
+=== src/features/products/types/.gitkeep
+
+=== src/shared/components/common/.gitkeep
+
+=== src/shared/components/layout/.gitkeep
+
+=== src/shared/components/ui/.gitkeep
+
+=== src/shared/constants/.gitkeep
+
+=== src/shared/hooks/.gitkeep
+
+=== src/shared/lib/.gitkeep
+
+=== src/shared/types/.gitkeep
+
+=== src/shared/utils/.gitkeep
+
+=== src/store/.gitkeep
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > next / tba / js 1`] = `
+"=== src/app/about-us/page.js
+export default function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/app/about-us/page.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/dashboard/layout.js
+export default function DashboardLayout({ children }) {
+  return <section>{children}</section>
+}
+
+=== src/app/dashboard/page.js
+export default function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/app/dashboard/page.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/orders/[id]/page.js
+import { Suspense } from 'react'
+
+async function OrdersContent({ params }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/orders/[id]/page.js to change this page.</p>
+    </main>
+  )
+}
+
+export default function OrdersPage({ params }) {
+  return (
+    <Suspense fallback={null}>
+      <OrdersContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/app/orders/layout.js
+export default function OrdersLayout({ children }) {
+  return <section>{children}</section>
+}
+
+=== src/app/page.js
+export default function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/app/page.js to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/products/[id]/page.js
+import { Suspense } from 'react'
+
+async function ProductsContent({ params }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/products/[id]/page.js to change this page.</p>
+    </main>
+  )
+}
+
+export default function ProductsPage({ params }) {
+  return (
+    <Suspense fallback={null}>
+      <ProductsContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/components/common/.gitkeep
+
+=== src/components/layout/.gitkeep
+
+=== src/components/ui/.gitkeep
+
+=== src/constants/.gitkeep
+
+=== src/hooks/.gitkeep
+
+=== src/lib/.gitkeep
+
+=== src/services/.gitkeep
+
+=== src/store/.gitkeep
+
+=== src/utils/.gitkeep
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > next / tba / ts 1`] = `
+"=== src/app/about-us/page.tsx
+export default function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/app/about-us/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/dashboard/layout.tsx
+export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+  return <section>{children}</section>
+}
+
+=== src/app/dashboard/page.tsx
+export default function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/app/dashboard/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/orders/[id]/page.tsx
+import { Suspense } from 'react'
+
+async function OrdersContent({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/orders/[id]/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+export default function OrdersPage({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <Suspense fallback={null}>
+      <OrdersContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/app/orders/layout.tsx
+export default function OrdersLayout({ children }: { children: React.ReactNode }) {
+  return <section>{children}</section>
+}
+
+=== src/app/page.tsx
+export default function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/app/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/app/products/[id]/page.tsx
+import { Suspense } from 'react'
+
+async function ProductsContent({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/app/products/[id]/page.tsx to change this page.</p>
+    </main>
+  )
+}
+
+export default function ProductsPage({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <Suspense fallback={null}>
+      <ProductsContent params={params} />
+    </Suspense>
+  )
+}
+
+=== src/components/common/.gitkeep
+
+=== src/components/layout/.gitkeep
+
+=== src/components/ui/.gitkeep
+
+=== src/constants/.gitkeep
+
+=== src/hooks/.gitkeep
+
+=== src/lib/.gitkeep
+
+=== src/services/.gitkeep
+
+=== src/store/.gitkeep
+
+=== src/types/.gitkeep
+
+=== src/utils/.gitkeep
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > react / fba / js 1`] = `
+"=== src/app/App.jsx
+import { BrowserRouter } from 'react-router-dom'
+import { AppRouter } from './router'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
+  )
+}
+
+=== src/app/providers/.gitkeep
+
+=== src/app/router.jsx
+import { Route, Routes } from 'react-router-dom'
+import { HomePage } from '@/features/home'
+import { AboutUsPage } from '@/features/about-us'
+import { ProductsPage } from '@/features/products'
+import { DashboardPage, DashboardLayout } from '@/features/dashboard'
+import { OrdersPage, OrdersLayout } from '@/features/orders'
+// zakieh:imports
+
+export function AppRouter() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/about-us" element={<AboutUsPage />} />
+      <Route path="/products/:id" element={<ProductsPage />} />
+      <Route path="/dashboard" element={<DashboardLayout />}>
+        <Route index element={<DashboardPage />} />
+      </Route>
+      <Route path="/orders" element={<OrdersLayout />}>
+        <Route path=":id" element={<OrdersPage />} />
+      </Route>
+      {/* zakieh:routes */}
+    </Routes>
+  )
+}
+
+=== src/features/about-us/AboutUsPage.jsx
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/features/about-us/AboutUsPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.js
+export { AboutUsPage } from './AboutUsPage'
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/dashboard/components/.gitkeep
+
+=== src/features/dashboard/DashboardLayout.jsx
+import { Outlet } from 'react-router-dom'
+
+export function DashboardLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/dashboard/DashboardPage.jsx
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/features/dashboard/DashboardPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.js
+export { DashboardPage } from './DashboardPage'
+export { DashboardLayout } from './DashboardLayout'
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/HomePage.jsx
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/features/home/HomePage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.js
+export { HomePage } from './HomePage'
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/orders/components/.gitkeep
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.js
+export { OrdersPage } from './OrdersPage'
+export { OrdersLayout } from './OrdersLayout'
+
+=== src/features/orders/OrdersLayout.jsx
+import { Outlet } from 'react-router-dom'
+
+export function OrdersLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/orders/OrdersPage.jsx
+import { useParams } from 'react-router-dom'
+
+export function OrdersPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/orders/OrdersPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.js
+export { ProductsPage } from './ProductsPage'
+
+=== src/features/products/ProductsPage.jsx
+import { useParams } from 'react-router-dom'
+
+export function ProductsPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/products/ProductsPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/products/services/.gitkeep
+
+=== src/main.jsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './styles/index.css'
+import App from './app/App'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+=== src/styles/index.css
+/* css */
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > react / fba / ts 1`] = `
+"=== src/app/App.tsx
+import { BrowserRouter } from 'react-router-dom'
+import { AppRouter } from './router'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
+  )
+}
+
+=== src/app/providers/.gitkeep
+
+=== src/app/router.tsx
+import { Route, Routes } from 'react-router-dom'
+import { HomePage } from '@/features/home'
+import { AboutUsPage } from '@/features/about-us'
+import { ProductsPage } from '@/features/products'
+import { DashboardPage, DashboardLayout } from '@/features/dashboard'
+import { OrdersPage, OrdersLayout } from '@/features/orders'
+// zakieh:imports
+
+export function AppRouter() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/about-us" element={<AboutUsPage />} />
+      <Route path="/products/:id" element={<ProductsPage />} />
+      <Route path="/dashboard" element={<DashboardLayout />}>
+        <Route index element={<DashboardPage />} />
+      </Route>
+      <Route path="/orders" element={<OrdersLayout />}>
+        <Route path=":id" element={<OrdersPage />} />
+      </Route>
+      {/* zakieh:routes */}
+    </Routes>
+  )
+}
+
+=== src/features/about-us/AboutUsPage.tsx
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/features/about-us/AboutUsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.ts
+export { AboutUsPage } from './AboutUsPage'
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/about-us/types/.gitkeep
+
+=== src/features/dashboard/components/.gitkeep
+
+=== src/features/dashboard/DashboardLayout.tsx
+import { Outlet } from 'react-router-dom'
+
+export function DashboardLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/dashboard/DashboardPage.tsx
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/features/dashboard/DashboardPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.ts
+export { DashboardPage } from './DashboardPage'
+export { DashboardLayout } from './DashboardLayout'
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/dashboard/types/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/HomePage.tsx
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/features/home/HomePage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.ts
+export { HomePage } from './HomePage'
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/home/types/.gitkeep
+
+=== src/features/orders/components/.gitkeep
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.ts
+export { OrdersPage } from './OrdersPage'
+export { OrdersLayout } from './OrdersLayout'
+
+=== src/features/orders/OrdersLayout.tsx
+import { Outlet } from 'react-router-dom'
+
+export function OrdersLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/orders/OrdersPage.tsx
+import { useParams } from 'react-router-dom'
+
+export function OrdersPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/orders/OrdersPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/orders/types/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.ts
+export { ProductsPage } from './ProductsPage'
+
+=== src/features/products/ProductsPage.tsx
+import { useParams } from 'react-router-dom'
+
+export function ProductsPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/features/products/ProductsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/features/products/services/.gitkeep
+
+=== src/features/products/types/.gitkeep
+
+=== src/main.tsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './styles/index.css'
+import App from './app/App'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+=== src/styles/index.css
+/* css */
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > react / hybrid / js 1`] = `
+"=== src/app/App.jsx
+import { BrowserRouter } from 'react-router-dom'
+import { AppRouter } from './router'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
+  )
+}
+
+=== src/app/providers/.gitkeep
+
+=== src/app/router.jsx
+import { Route, Routes } from 'react-router-dom'
+import { HomePage } from '@/pages/HomePage'
+import { AboutUsPage } from '@/pages/AboutUsPage'
+import { ProductsPage } from '@/pages/ProductsPage'
+import { DashboardPage } from '@/pages/DashboardPage'
+import { DashboardLayout } from '@/features/dashboard/components/DashboardLayout'
+import { OrdersPage } from '@/pages/OrdersPage'
+import { OrdersLayout } from '@/features/orders/components/OrdersLayout'
+// zakieh:imports
+
+export function AppRouter() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/about-us" element={<AboutUsPage />} />
+      <Route path="/products/:id" element={<ProductsPage />} />
+      <Route path="/dashboard" element={<DashboardLayout />}>
+        <Route index element={<DashboardPage />} />
+      </Route>
+      <Route path="/orders" element={<OrdersLayout />}>
+        <Route path=":id" element={<OrdersPage />} />
+      </Route>
+      {/* zakieh:routes */}
+    </Routes>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.js
+export {}
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/dashboard/components/DashboardLayout.jsx
+import { Outlet } from 'react-router-dom'
+
+export function DashboardLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.js
+export {}
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.js
+export {}
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/orders/components/OrdersLayout.jsx
+import { Outlet } from 'react-router-dom'
+
+export function OrdersLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.js
+export {}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.js
+export {}
+
+=== src/features/products/services/.gitkeep
+
+=== src/main.jsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './styles/index.css'
+import App from './app/App'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+=== src/pages/AboutUsPage.jsx
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/pages/AboutUsPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/DashboardPage.jsx
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/pages/DashboardPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/HomePage.jsx
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/pages/HomePage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/OrdersPage.jsx
+import { useParams } from 'react-router-dom'
+
+export function OrdersPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/OrdersPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/ProductsPage.jsx
+import { useParams } from 'react-router-dom'
+
+export function ProductsPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/ProductsPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/shared/components/common/.gitkeep
+
+=== src/shared/components/layout/.gitkeep
+
+=== src/shared/components/ui/.gitkeep
+
+=== src/shared/constants/.gitkeep
+
+=== src/shared/hooks/.gitkeep
+
+=== src/shared/services/.gitkeep
+
+=== src/shared/utils/.gitkeep
+
+=== src/store/.gitkeep
+
+=== src/styles/index.css
+/* css */
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > react / hybrid / ts 1`] = `
+"=== src/app/App.tsx
+import { BrowserRouter } from 'react-router-dom'
+import { AppRouter } from './router'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
+  )
+}
+
+=== src/app/providers/.gitkeep
+
+=== src/app/router.tsx
+import { Route, Routes } from 'react-router-dom'
+import { HomePage } from '@/pages/HomePage'
+import { AboutUsPage } from '@/pages/AboutUsPage'
+import { ProductsPage } from '@/pages/ProductsPage'
+import { DashboardPage } from '@/pages/DashboardPage'
+import { DashboardLayout } from '@/features/dashboard/components/DashboardLayout'
+import { OrdersPage } from '@/pages/OrdersPage'
+import { OrdersLayout } from '@/features/orders/components/OrdersLayout'
+// zakieh:imports
+
+export function AppRouter() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/about-us" element={<AboutUsPage />} />
+      <Route path="/products/:id" element={<ProductsPage />} />
+      <Route path="/dashboard" element={<DashboardLayout />}>
+        <Route index element={<DashboardPage />} />
+      </Route>
+      <Route path="/orders" element={<OrdersLayout />}>
+        <Route path=":id" element={<OrdersPage />} />
+      </Route>
+      {/* zakieh:routes */}
+    </Routes>
+  )
+}
+
+=== src/features/about-us/components/.gitkeep
+
+=== src/features/about-us/hooks/.gitkeep
+
+=== src/features/about-us/index.ts
+export {}
+
+=== src/features/about-us/services/.gitkeep
+
+=== src/features/about-us/types/.gitkeep
+
+=== src/features/dashboard/components/DashboardLayout.tsx
+import { Outlet } from 'react-router-dom'
+
+export function DashboardLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/dashboard/hooks/.gitkeep
+
+=== src/features/dashboard/index.ts
+export {}
+
+=== src/features/dashboard/services/.gitkeep
+
+=== src/features/dashboard/types/.gitkeep
+
+=== src/features/home/components/.gitkeep
+
+=== src/features/home/hooks/.gitkeep
+
+=== src/features/home/index.ts
+export {}
+
+=== src/features/home/services/.gitkeep
+
+=== src/features/home/types/.gitkeep
+
+=== src/features/orders/components/OrdersLayout.tsx
+import { Outlet } from 'react-router-dom'
+
+export function OrdersLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/features/orders/hooks/.gitkeep
+
+=== src/features/orders/index.ts
+export {}
+
+=== src/features/orders/services/.gitkeep
+
+=== src/features/orders/types/.gitkeep
+
+=== src/features/products/components/.gitkeep
+
+=== src/features/products/hooks/.gitkeep
+
+=== src/features/products/index.ts
+export {}
+
+=== src/features/products/services/.gitkeep
+
+=== src/features/products/types/.gitkeep
+
+=== src/main.tsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './styles/index.css'
+import App from './app/App'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+=== src/pages/AboutUsPage.tsx
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/pages/AboutUsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/DashboardPage.tsx
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/pages/DashboardPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/HomePage.tsx
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/pages/HomePage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/OrdersPage.tsx
+import { useParams } from 'react-router-dom'
+
+export function OrdersPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/OrdersPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/ProductsPage.tsx
+import { useParams } from 'react-router-dom'
+
+export function ProductsPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/ProductsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/shared/components/common/.gitkeep
+
+=== src/shared/components/layout/.gitkeep
+
+=== src/shared/components/ui/.gitkeep
+
+=== src/shared/constants/.gitkeep
+
+=== src/shared/hooks/.gitkeep
+
+=== src/shared/services/.gitkeep
+
+=== src/shared/types/.gitkeep
+
+=== src/shared/utils/.gitkeep
+
+=== src/store/.gitkeep
+
+=== src/styles/index.css
+/* css */
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > react / tba / js 1`] = `
+"=== src/App.jsx
+import { BrowserRouter } from 'react-router-dom'
+import { AppRouter } from '@/routes'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
+  )
+}
+
+=== src/assets/.gitkeep
+
+=== src/components/common/.gitkeep
+
+=== src/components/layout/DashboardLayout.jsx
+import { Outlet } from 'react-router-dom'
+
+export function DashboardLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/components/layout/OrdersLayout.jsx
+import { Outlet } from 'react-router-dom'
+
+export function OrdersLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/components/ui/.gitkeep
+
+=== src/constants/.gitkeep
+
+=== src/hooks/.gitkeep
+
+=== src/main.jsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './styles/index.css'
+import App from './App'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+=== src/pages/AboutUsPage.jsx
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/pages/AboutUsPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/DashboardPage.jsx
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/pages/DashboardPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/HomePage.jsx
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/pages/HomePage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/OrdersPage.jsx
+import { useParams } from 'react-router-dom'
+
+export function OrdersPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/OrdersPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/ProductsPage.jsx
+import { useParams } from 'react-router-dom'
+
+export function ProductsPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/ProductsPage.jsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/routes/index.jsx
+import { Route, Routes } from 'react-router-dom'
+import { HomePage } from '@/pages/HomePage'
+import { AboutUsPage } from '@/pages/AboutUsPage'
+import { ProductsPage } from '@/pages/ProductsPage'
+import { DashboardPage } from '@/pages/DashboardPage'
+import { DashboardLayout } from '@/components/layout/DashboardLayout'
+import { OrdersPage } from '@/pages/OrdersPage'
+import { OrdersLayout } from '@/components/layout/OrdersLayout'
+// zakieh:imports
+
+export function AppRouter() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/about-us" element={<AboutUsPage />} />
+      <Route path="/products/:id" element={<ProductsPage />} />
+      <Route path="/dashboard" element={<DashboardLayout />}>
+        <Route index element={<DashboardPage />} />
+      </Route>
+      <Route path="/orders" element={<OrdersLayout />}>
+        <Route path=":id" element={<OrdersPage />} />
+      </Route>
+      {/* zakieh:routes */}
+    </Routes>
+  )
+}
+
+=== src/services/.gitkeep
+
+=== src/store/.gitkeep
+
+=== src/styles/index.css
+/* css */
+
+=== src/utils/.gitkeep
+"
+`;
+
+exports[`project plan snapshots (framework x architecture x language) > react / tba / ts 1`] = `
+"=== src/App.tsx
+import { BrowserRouter } from 'react-router-dom'
+import { AppRouter } from '@/routes'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
+  )
+}
+
+=== src/assets/.gitkeep
+
+=== src/components/common/.gitkeep
+
+=== src/components/layout/DashboardLayout.tsx
+import { Outlet } from 'react-router-dom'
+
+export function DashboardLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/components/layout/OrdersLayout.tsx
+import { Outlet } from 'react-router-dom'
+
+export function OrdersLayout() {
+  return (
+    <section>
+      <Outlet />
+    </section>
+  )
+}
+
+=== src/components/ui/.gitkeep
+
+=== src/constants/.gitkeep
+
+=== src/hooks/.gitkeep
+
+=== src/main.tsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './styles/index.css'
+import App from './App'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+=== src/pages/AboutUsPage.tsx
+export function AboutUsPage() {
+  return (
+    <main>
+      <h1>About Us</h1>
+      <p>Edit src/pages/AboutUsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/DashboardPage.tsx
+export function DashboardPage() {
+  return (
+    <main>
+      <h1>Dashboard</h1>
+      <p>Edit src/pages/DashboardPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/HomePage.tsx
+export function HomePage() {
+  return (
+    <main>
+      <h1>Home</h1>
+      <p>Edit src/pages/HomePage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/OrdersPage.tsx
+import { useParams } from 'react-router-dom'
+
+export function OrdersPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Orders</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/OrdersPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/pages/ProductsPage.tsx
+import { useParams } from 'react-router-dom'
+
+export function ProductsPage() {
+  const { id } = useParams()
+
+  return (
+    <main>
+      <h1>Products</h1>
+      <p>ID: {id}</p>
+      <p>Edit src/pages/ProductsPage.tsx to change this page.</p>
+    </main>
+  )
+}
+
+=== src/routes/index.tsx
+import { Route, Routes } from 'react-router-dom'
+import { HomePage } from '@/pages/HomePage'
+import { AboutUsPage } from '@/pages/AboutUsPage'
+import { ProductsPage } from '@/pages/ProductsPage'
+import { DashboardPage } from '@/pages/DashboardPage'
+import { DashboardLayout } from '@/components/layout/DashboardLayout'
+import { OrdersPage } from '@/pages/OrdersPage'
+import { OrdersLayout } from '@/components/layout/OrdersLayout'
+// zakieh:imports
+
+export function AppRouter() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/about-us" element={<AboutUsPage />} />
+      <Route path="/products/:id" element={<ProductsPage />} />
+      <Route path="/dashboard" element={<DashboardLayout />}>
+        <Route index element={<DashboardPage />} />
+      </Route>
+      <Route path="/orders" element={<OrdersLayout />}>
+        <Route path=":id" element={<OrdersPage />} />
+      </Route>
+      {/* zakieh:routes */}
+    </Routes>
+  )
+}
+
+=== src/services/.gitkeep
+
+=== src/store/.gitkeep
+
+=== src/styles/index.css
+/* css */
+
+=== src/types/.gitkeep
+
+=== src/utils/.gitkeep
+"
+`;
