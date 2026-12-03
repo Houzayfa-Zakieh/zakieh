@@ -4,7 +4,7 @@
 
 [العربية](README.ar.md) · [Architectures](docs/ARCHITECTURES.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
 
-> **Status: v0.1.** The core is implemented and tested. Zakieh is not on npm yet, so for now run it from source (see [Try it from source](#try-it-from-source)). Follow the [roadmap](ROADMAP.md) for what comes next.
+> **Status: v0.1.** The core is implemented and tested. Zakieh is now on npm. Follow the [roadmap](ROADMAP.md) for what comes next.
 
 ## Why Zakieh exists
 
@@ -33,7 +33,7 @@ zakieh add feature cart
 
 ## Usage
 
-Once published to npm:
+Run it with npm:
 
 ```bash
 npm create zakieh@latest
