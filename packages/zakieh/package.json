@@ -1,6 +1,6 @@
 {
   "name": "zakieh",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Scaffold a Next.js or React project with the folder architecture you choose (TBA, FBA or Hybrid).",
   "keywords": [
     "scaffold",

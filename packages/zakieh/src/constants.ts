@@ -12,10 +12,9 @@ export const REACT_ROUTER_VERSION = '^7.0.0';
 
 /**
  * Generated projects add `zakieh` as a devDependency so `npx zakieh add page` works.
- * Keep this false until the package has been published to npm, otherwise `npm install`
- * in a generated project would fail with a 404.
+ * The package is published on npm (since 0.1.0), so this is safe to enable.
  */
-export const ADD_SELF_AS_DEV_DEPENDENCY = false;
+export const ADD_SELF_AS_DEV_DEPENDENCY = true;
 
 export const ARCHITECTURE_LABELS = {
   tba: 'TBA — Type-Based: files grouped by what they are',

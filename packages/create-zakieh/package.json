@@ -1,6 +1,6 @@
 {
   "name": "create-zakieh",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run `npm create zakieh@latest` to scaffold a Next.js or React project with the folder architecture you choose.",
   "keywords": [
     "create",

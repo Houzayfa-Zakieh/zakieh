@@ -19,13 +19,24 @@ jobs:
           node-version: 22
           cache: pnpm
           registry-url: https://registry.npmjs.org
+      # Staged publishing needs npm >= 11.15
+      - name: Update npm
+        run: npm install -g npm@latest
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
       - run: pnpm test
-      - name: Publish to npm
-        run: pnpm --filter zakieh --filter create-zakieh publish --access public --no-git-checks --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      # pnpm pack resolves workspace:* ranges into real versions before publishing
+      - name: Pack
+        run: |
+          mkdir -p "$RUNNER_TEMP/pack"
+          pnpm --filter zakieh pack --pack-destination "$RUNNER_TEMP/pack"
+          pnpm --filter create-zakieh pack --pack-destination "$RUNNER_TEMP/pack"
+      # Authenticates with OIDC (trusted publishing). A maintainer approves the staged versions on npmjs.com.
+      - name: Stage on npm
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          npm stage publish "$RUNNER_TEMP/pack/zakieh-${VERSION}.tgz" --access public
+          npm stage publish "$RUNNER_TEMP/pack/create-zakieh-${VERSION}.tgz" --access public
       - name: GitHub Release
         uses: softprops/action-gh-release@v2
         with:
